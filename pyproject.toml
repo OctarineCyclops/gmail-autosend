@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gmail-autosend"
+version = "1.0.0"
+description = "Reusable Gmail auto-send agent: send HTML/text/attachment email via Gmail SMTP with an app password. Stdlib-only core; pluggable credentials (env var, Windows DPAPI)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "OctarineCyclops" }]
+keywords = ["gmail", "smtp", "email", "notifications", "app-password"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+gmail-autosend = "gmail_autosend.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
