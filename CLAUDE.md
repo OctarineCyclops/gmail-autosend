@@ -47,3 +47,23 @@ Bump `version` in `pyproject.toml` + `__init__.py`, update `CHANGELOG.md`, tag
 `pip install -e ".[dev]" && pytest`. Tests mock `smtplib.SMTP`; they never send
 real email. For a real end-to-end check, use the CLI with a throwaway app
 password and verify rendering in Outlook desktop + mobile.
+
+## Engineering review by Neo (GitHub handover)
+
+Neo is a ChatGPT agent the owner has asked to review this repository from a software-engineering
+perspective only: repository organization, code structure, Git/GitHub workflow, documentation,
+dependencies, automated tests and maintainability.
+
+- **Functionality stays with Claude.** Neo refuses any change to functionality or business logic,
+  even if asked. Do not ask Neo for one, and do not read a Neo review as approval of behaviour.
+- **Markers of Neo's work:** branch `neo/<project>-<purpose>-YYYYMMDD[-HHMM]`, commit subject
+  `neo: <purpose>`, pull request title `[Neo] <project>: <purpose>`. Commits use the configured Git
+  identity, so go by these markers, not the author. Do not rewrite the history of `neo/` branches.
+- **How to reach Neo:** through GitHub only; there is no direct chat. Neo reviews a pull request when
+  it is opened, marked ready or updated, or when a pull request comment contains exactly
+  `Neo review requested` together with a specific engineering question.
+- **Pull request body:** what changed and why; branch and files; tests run with their results, and
+  anything untested; risks, assumptions and open questions.
+- **Merging:** nothing is merged automatically. Neo's pull requests wait for the owner's agreed review.
+- **This repository is public:** put no sensitive information (private data, credentials, details of
+  the private projects that use this package) in pull requests, comments or commits.
